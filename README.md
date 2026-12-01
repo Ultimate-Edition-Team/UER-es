@@ -1,3 +1,3 @@
 # Spanish localization
 
-This repository includes additional files of the spanish localization of SCP:CB UE such as those found in the GFX and SFX folders of the main game.
+This repository includes additional Spanish localization files for SCP:CB UE, such as those in the main game's GFX and SFX folders.
